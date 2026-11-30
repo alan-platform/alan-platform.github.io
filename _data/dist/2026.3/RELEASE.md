@@ -31,8 +31,20 @@ keyed like `'openid authority client ids'`, `( )` when no authority has a secret
 now returns to `<base uri>oidc/resume`: register that address with the client at every provider
 before the application moves to 35, or the provider refuses the login.
 
-Web clients: 2026.3 publishes auto-webclient athena.2 and webclient athena.2.0 (planning interaction
-modes, selections, resizing and nesting; the barcode feature). A 2026.3 project on athena.1 runs
-`./alan upgrade system-type auto-webclient` (and `webclient`); the bundles convert the systems from
-athena.1 and from zora.1 to zora.4, and leave the planning annotations to the hand: their RELEASE.md
-says which, and the build reports each.
+Web clients: 2026.3 publishes auto-webclient athena.4 and webclient athena.4.0 (since athena.2: a
+derived property opens its derivation, queries in graph order, actions inside operation parameters,
+CSV import progress, a client that stays responsive while it processes updates). `./alan upgrade
+platform 2026.3` moves a 2026.2 project to them with the platform. A project already on 2026.3 runs
+the same command; it then moves only the system types, a session manager on 34 included (see above).
+The bundles convert an auto-webclient system on zora.1, zora.2, zora.3, zora.4, athena.1, athena.2 or
+athena.3, and a webclient system on zora.3.0, zora.3.1, zora.4.0, athena.1.0, athena.2.3 or
+athena.3.1. A webclient system on another version, such as zora.1.0 or athena.2.0 (the 2026.3 pin so
+far), is changed by hand, fixing what the build reports; athena.2.1 to athena.2.3 have no notes of
+their own. The RELEASE.md of a bundle covers only its last step (auto-webclient athena.4 after
+athena.3, webclient athena.4.0 after athena.3.1). A project also reads the notes of each version
+between its own and athena.4. They are published from athena.1 on, at
+`https://alan-platform.com/pages/docs/<system type>/<version>/release-notes.html`: auto-webclient
+athena.1, athena.2 and athena.3, webclient athena.1.0, athena.2.3 and athena.3.1. They give the hand
+fixes the build reports, such as the planning annotations (auto-webclient athena.2). For a project
+that comes from zora.1 the athena.1 notes also list checks the build does not report ("Check by
+hand"); the upgrade report does not name them.

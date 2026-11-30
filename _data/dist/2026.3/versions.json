@@ -2,7 +2,7 @@
 	"platform version": "2026.3",
 	"system types": {
 		"auto-webclient": {
-			"version": "athena.2"
+			"version": "athena.4"
 		},
 		"connector": {
 			"version": "40"
@@ -20,7 +20,7 @@
 			"version": "120"
 		},
 		"webclient": {
-			"version": "athena.2.0"
+			"version": "athena.4.0"
 		}
 	}
 }
