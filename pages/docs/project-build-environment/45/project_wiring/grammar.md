@@ -8,7 +8,6 @@ url: "/pages/docs/project-build-environment/45/project_wiring/grammar.html"
 toc: true
 ---
 
-
 ## The *minimal wiring*
 ---
 Every Alan project needs a [`wiring`](#wiring).
@@ -293,3 +292,4 @@ The `provided-connections` section describes which parts of your systems can be 
 </pre>
 </div>
 </div>
+

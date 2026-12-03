@@ -8,7 +8,6 @@ url: "/pages/docs/project-build-environment/45/deployment/grammar.html"
 toc: true
 ---
 
-
 ## Deployment
 ---
 In order to run an Alan application it needs to be deployed by an Alan Application Server.
@@ -312,3 +311,4 @@ Some systems require a schedule to perform tasks at specific moments in time.
 </pre>
 </div>
 </div>
+
